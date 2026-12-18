@@ -1,0 +1,19 @@
+{
+  "name": "DUKETENNIS — The Culture Beyond Tennis",
+  "short_name": "DukeTennis",
+  "description": "Book a session with DUKETENNIS at Rolider Sports Complex, Accra — court hire, private sessions, group classes, attendance and coach chat.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0A3D2A",
+  "categories": ["sports", "lifestyle"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
